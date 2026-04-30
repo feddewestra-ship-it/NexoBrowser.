@@ -1,2 +1,2 @@
 # WELCOME TO MY LITTLE PROJECT!
-- soon live on MS Store
+- v1.0.2
